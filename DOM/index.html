@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
+    <!-- <script src="./file1.js" defer></script> -->
+    <!-- <script src="./querySelector.js" defer></script> -->
+    <!-- <script src="./changeText.js" defer></script> -->
+    <!-- <script src="./changeStyling.js" defer></script> -->
+    <script src="./getAndSetAttributes.js" defer></script>
+
     <title>My Website</title>
   </head>
   <body>
@@ -11,19 +17,21 @@
       <nav class="container nav">
         <h1 class="logo">Website</h1>
         <ul class="nav-items">
-          <li>
-            <a href=""> Home</a>
+          <li class="nav-item">
+            <a href="#home"> Home</a>
           </li>
-          <li>
+          <li class="nav-item">
             <a href=""> Todo </a>
           </li>
-          <li>
+          <li class="nav-item">
             <a href=""> Sign Up</a>
           </li>
         </ul>
       </nav>
       <div class="headline">
-        <h1>Manage Yoyr Task</h1>
+        <h2 id="main-heading">
+          Manage Your Task <span style="display: none">Hii</span>
+        </h2>
         <button class="btn btn-headline">Learn More</button>
       </div>
     </header>
