@@ -4,3 +4,5 @@ console.log(headline.innerHTML);
 // headline.innerHTML += '<button class = "\btn">Learn more</button>';
 
 // console.log(headline.innerHTML);
+
+document.getElementById;

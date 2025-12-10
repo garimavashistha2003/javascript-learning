@@ -39,35 +39,35 @@ const url = "https://jsonplaceholder.typicode.com/posts";
 
 
 // --------------- retrive all post title ---------------
-// fetch(url).then((response )=>{
-//     return response.json();
-// }).then((data)=>{
-//     // return data[1].title;
-//     const titles = data.map(post => post.title) ;
-//     return titles;
-// }).then((titles)=>{
-//     console.log(titles);
-// })
+fetch(url).then((response )=>{
+    return response.json();
+}).then((data)=>{
+    // return data[1].title;
+    const titles = data.map(post => post.title) ;
+    return titles;
+}).then((titles)=>{
+    console.log(titles);
+})
 
 
 
 //error block chal jayega -----------------
 //catch chalta hai (because tumne throw kiya)
 
-fetch(url).then((response)=>{
-    if(response.ok){
-        return response.json();
-    }else{
-        throw new Error("something went wrong ")
-    }
+// fetch(url).then((response)=>{
+//     if(response.ok){
+//         return response.json();
+//     }else{
+//         throw new Error("something went wrong ")
+//     }
 
     
-}).then((data)=>{
-    console.log(data);
-}).catch((error)=>{
-    console.log("inside catch ")
-    console.log(error);
-})
+// }).then((data)=>{
+//     console.log(data);
+// }).catch((error)=>{
+//     console.log("inside catch ")
+//     console.log(error);
+// })
 
 
 

@@ -1,6 +1,6 @@
 const navItems = document.querySelectorAll("a");
 
-console.log(navItems.length);
+console.log(navItems);
 
 //can't use foreach method to iterate HTML collection
 
