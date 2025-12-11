@@ -34,7 +34,22 @@
 // console.log(h1.nextSibling);
 // console.log(h1.nextElementSibling);
 
-const head = document.querySelector("head");
-console.log(head);
-const title = document.querySelector("title");
-console.log(title); //
+const div = document.querySelector("div");
+console.log(div.parentNode);
+console.log(div.parentElement);
+console.log(div.childNodes);
+console.log(div.children);
+console.log(div.nextSibling);
+const h1 = div.children[0];
+console.log(h1);
+console.log(h1.nextElementSibling);
+console.log(h1.nextSibling);
+// const textNode = div.childNodes[0];
+// console.log(textNode);
+// console.log(textNode.parentElement);
+// console.log(textNode.parentNode);
+
+// const head = document.querySelector("head"); //any element node
+// console.log(head);
+// const title = document.querySelector("title");
+// console.log(title);

@@ -8,6 +8,7 @@
 body {
   font-family: "Poppins", sans-serif;
 }
+
 .header {
   min-height: 60vh;
   background: url("./bg-img.jpg");
@@ -16,6 +17,10 @@ body {
   background-size: cover;
   color: white;
   position: relative;
+}
+.bg-dark {
+  background: black;
+  color: pink;
 }
 
 a {
@@ -77,6 +82,19 @@ a {
   margin-top: 1rem;
 }
 
+.todo-list {
+  text-align: left;
+  font-size: 1.2rem;
+  list-style-type: none;
+}
+
+.todo-list li {
+  padding: 0.7rem;
+  background: #444;
+  color: cyan;
+  margin-top: 1rem;
+  text-transform: capitalize;
+}
 .form-todo input {
   min-height: 100%;
 }
